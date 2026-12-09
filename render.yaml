@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: parallel-universe-mpi
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PU_PUBLIC
+        value: '1'
